@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/kitaabLelo-master.iml" filepath="$PROJECT_DIR$/.idea/kitaabLelo-master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/kitaabLelo-master/kitaablelo.iml" filepath="$PROJECT_DIR$/kitaabLelo-master/kitaablelo.iml" />
     </modules>
   </component>
 </project>
